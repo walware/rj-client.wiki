@@ -1,0 +1,4 @@
+h2. Java Properties
+
+| Property                                 | Component    | Version | Description | Default |
+| @de.walware.rj.client.keepaliveInterval@ | RJ-Client    | 1.0.4-  | interval (ms) for keepalive 'ping' | 45000 |
