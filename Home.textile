@@ -3,4 +3,4 @@
 
 h3. Version 1.2
 
-RJ-Client version 1.2 uses RJ-Core version 1.1 (there is version 1.2)
+RJ-Client version 1.2 uses RJ-Core version 1.1 (there is no version 1.2 of RJ-Core)
